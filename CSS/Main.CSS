@@ -136,8 +136,11 @@
 
 @media (max-width: 768px) {
     .home {
-        height: 100vh !important;
+        height: 5000vh !important;
         background-attachment: fixed;
+    }
+    .intro {
+        margin-top: -30px !important;
     }
 }
 

@@ -126,6 +126,9 @@ body {
         height: 80vh !important;
         background-attachment: fixed;
     }
+    .intro {
+        margin-top: 80px !important;
+    }
 }
 
 @media (max-width: 992px) {
